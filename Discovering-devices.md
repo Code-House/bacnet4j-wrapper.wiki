@@ -59,5 +59,5 @@ Be aware that generated groups and tags are just for supporting purposes. Not al
 
 Example command call:
 ```sh
-java -cp assembly-1.0.1.jar org.code_house.bacnet4j.wrapper.ip.GeneratorMain 192.168.1.255 10 1339 false false oh22.items
+java -cp assembly-1.0.2.jar org.code_house.bacnet4j.wrapper.ip.GeneratorMain 192.168.1.255 10 1339 false false oh22.items
 ```
