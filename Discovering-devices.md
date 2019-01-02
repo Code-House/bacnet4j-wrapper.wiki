@@ -38,6 +38,15 @@ Arguments are ordered and they must occur in given order:
 java -cp assembly-1.0.2.jar org.code_house.bacnet4j.wrapper.ip.DiscoveryMain [address] [timeout] [device-id] [output-file]
 ```
 
+### Generating CSV output
+Starting from 1.1.0 release there is one more network program provided - a CSV exporter. Its arguments are the same as for discovery program including redirecting output to file.
+
+Below is sample output of program:
+```
+Network,Address,DeviceId,ObjectType,ObjectIdentifier,Name,Units,Description
+0,"192.168.1.144:47808",2014,analogOutput,1,"Bypass level","percent",""
+```
+
 ### Generating OpenHab configuration
 Because this library was intended as thin overlay over BACnet4J its primary use case is there. Even if openhab syntax is fairly simple it might be difficult to start on with bigger network or more complex device. 
 Starting from version 1.0.1 it is possible to create configuration file for OpenHab. Generated configuration is just starting point in integrating your device, but it should boost time needed for adoption of your industrail (or home :)) infrastructure.
